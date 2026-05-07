@@ -1,0 +1,6 @@
+<!-- Mintoken logomark — render this at 16, 48, 128 px and export PNGs. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect x="10" y="10" width="108" height="108" rx="28" fill="#11161f"/>
+  <rect x="24" y="44" width="80" height="18" rx="9" fill="#f7f1e1" opacity="0.82"/>
+  <rect x="44" y="72" width="40" height="18" rx="9" fill="#ff6a2b"/>
+</svg>

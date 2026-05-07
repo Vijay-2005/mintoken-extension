@@ -1,0 +1,62 @@
+/* Floating toggle badge injected on every supported AI chat site. */
+
+#__mintoken_badge__ {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 2147483647; /* above everything */
+  font-family: ui-monospace, "SF Mono", "JetBrains Mono", "Menlo", monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  user-select: none;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#__mintoken_badge__:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+}
+
+#__mintoken_badge__.on {
+  background: #ff6a2b;
+  color: #11161f;
+}
+
+#__mintoken_badge__.off {
+  background: rgba(17, 22, 31, 0.8);
+  color: rgba(247, 241, 225, 0.8);
+}
+
+#__mintoken_badge__ .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.9;
+}
+
+#__mintoken_badge__.on .dot {
+  background: #11161f;
+  box-shadow: 0 0 0 3px rgba(17, 22, 31, 0.15);
+}
+
+#__mintoken_badge__ .sep {
+  opacity: 0.45;
+  font-weight: 400;
+}
+
+#__mintoken_badge__ .saved {
+  font-weight: 500;
+  opacity: 0.9;
+}

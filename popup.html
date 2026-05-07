@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mintoken</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <span class="mark"><span class="bar-long"></span><span class="bar-short"></span></span>
+        <span class="name">mintoken</span>
+      </div>
+    </header>
+
+    <section class="toggle-row">
+      <div>
+        <div class="toggle-title">Compression</div>
+        <div class="toggle-sub">Auto-inject mintoken preamble on every message.</div>
+      </div>
+      <label class="switch">
+        <input id="toggle" type="checkbox" checked />
+        <span class="slider"></span>
+      </label>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <div class="stat-value" id="saved">0</div>
+        <div class="stat-label">tokens saved (est.)</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="sites">—</div>
+        <div class="stat-label">sites supported</div>
+      </div>
+    </section>
+
+    <section class="sites">
+      <div class="sites-title">Works on</div>
+      <div class="sites-list">
+        ChatGPT · Claude · Gemini · DeepSeek · Perplexity · Grok · Mistral ·
+        Copilot · Poe · HuggingChat · Kagi · OpenRouter · LMArena · Qwen
+      </div>
+    </section>
+
+    <footer>
+      <a href="https://mintoken.dev" target="_blank" rel="noopener">
+        mintoken.dev
+      </a>
+      <span class="version">v0.1.0</span>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

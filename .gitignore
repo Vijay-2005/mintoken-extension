@@ -1,0 +1,19 @@
+# Generated icons (commit only the source SVG)
+# Uncomment once you have a build step:
+# icons/icon16.png
+# icons/icon48.png
+# icons/icon128.png
+
+# Build artifacts
+*.zip
+*.crx
+*.xpi
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

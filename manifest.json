@@ -1,0 +1,82 @@
+{
+  "manifest_version": 3,
+  "name": "Mintoken — Cut your AI chat tokens 65%",
+  "short_name": "Mintoken",
+  "version": "0.2.0",
+  "description": "Cut your AI chat bills. Auto-injects the mintoken compression skill into ChatGPT, Claude, Gemini, DeepSeek, Perplexity, Grok, Copilot and more. Same answers, fewer tokens.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Mintoken"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*",
+    "https://claude.ai/*",
+    "https://claude.com/*",
+    "https://gemini.google.com/*",
+    "https://chat.deepseek.com/*",
+    "https://www.perplexity.ai/*",
+    "https://chat.mistral.ai/*",
+    "https://grok.com/*",
+    "https://x.com/i/grok*",
+    "https://copilot.microsoft.com/*",
+    "https://www.bing.com/chat*",
+    "https://poe.com/*",
+    "https://huggingface.co/chat/*",
+    "https://kagi.com/assistant*",
+    "https://openrouter.ai/chat*",
+    "https://lmarena.ai/*",
+    "https://chat.qwen.ai/*",
+    "https://t3.chat/*",
+    "https://meta.ai/*",
+    "https://www.meta.ai/*",
+    "https://duck.ai/*",
+    "https://duckduckgo.com/aichat*",
+    "https://you.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://claude.com/*",
+        "https://gemini.google.com/*",
+        "https://chat.deepseek.com/*",
+        "https://www.perplexity.ai/*",
+        "https://chat.mistral.ai/*",
+        "https://grok.com/*",
+        "https://x.com/i/grok*",
+        "https://copilot.microsoft.com/*",
+        "https://www.bing.com/chat*",
+        "https://poe.com/*",
+        "https://huggingface.co/chat/*",
+        "https://kagi.com/assistant*",
+        "https://openrouter.ai/chat*",
+        "https://lmarena.ai/*",
+        "https://chat.qwen.ai/*",
+        "https://t3.chat/*",
+        "https://meta.ai/*",
+        "https://www.meta.ai/*",
+        "https://duck.ai/*",
+        "https://duckduckgo.com/aichat*",
+        "https://you.com/*"
+      ],
+      "js": ["skill.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
